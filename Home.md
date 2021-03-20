@@ -34,5 +34,5 @@ need to rebase their forks to:
 https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere
 ```
 
-and continue your development from there. 
+and continue the development work from there. 
 
