@@ -1,5 +1,5 @@
 # Attention: Transition to the authoritative GFDL dycore repository in ufs-weather-model
-3/19/2021
+3/18/2021
 
 Currently the ufs-weather-model is pointing to the EMC fork of the authoritative GFDL dycore repository:
 
